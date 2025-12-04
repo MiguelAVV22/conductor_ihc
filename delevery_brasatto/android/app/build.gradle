@@ -1,0 +1,6 @@
+dependencies {
+    // other classpaths
+    classpath 'com.google.gms:google-services:4.4.2' // si ya existe, mantén o actualiza
+}
+
+apply plugin: 'com.google.gms.google-services'
